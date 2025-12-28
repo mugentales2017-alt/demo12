@@ -1,0 +1,227 @@
+[
+    {
+        "id": 1,
+        "name": "Anime Chiguruku",
+        "role": "YouTube Reviewer",
+        "image": "https://i.pinimg.com/736x/2b/4e/34/2b4e34656752fedb576d7b3c7d06bc6e.jpg",
+        "description": "Focuses on in-depth analysis and hidden details in Telugu dubbed releases.",
+        "picks": [
+            {
+                "title": "Solo Leveling",
+                "image": "https://u.livechart.me/anime_visuals/local_version/15924/image/a86db14caadfa2b7b082a659b54c709a.webp/large.jpg",
+                "rating": "9.2",
+                "year": "2024",
+                "format": "TV Series",
+                "link": "post.html"
+            },
+            {
+                "title": "Jujutsu Kaisen",
+                "image": "https://m.media-amazon.com/images/M/MV5BNGY4MTg3NzgtMmFkZi00NTg5LWExMmEtMWI3YzI1ODdmMWQ1XkEyXkFqcGdeQXVyMjQwMDg0Ng@@._V1_FMjpg_UX1000_.jpg",
+                "rating": "9.0",
+                "year": "2023",
+                "format": "TV Series",
+                "link": "post.html"
+            },
+            {
+                "title": "Demon Slayer",
+                "image": "https://m.media-amazon.com/images/M/MV5BMjJkMzczMzktMmViYS00ZTMxLWEzZjQtZTZkYjE1ZmQyNzExXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.9",
+                "year": "2022",
+                "format": "TV Series",
+                "link": "post.html"
+            },
+            {
+                "title": "Naruto",
+                "image": "https://m.media-amazon.com/images/M/MV5BZmQ5NGFiNWEtMmMyMC00MDdiLTg4YjktOGY5Yzc2MDUxMTE1XkEyXkFqcGdeQXVyNTA4NzY1MzY@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.7",
+                "year": "2002",
+                "format": "TV Series",
+                "link": "post.html"
+            },
+            {
+                "title": "One Piece",
+                "image": "https://m.media-amazon.com/images/M/MV5BODcwNWE3OTMtMDc3MS00NDFjLWE1OTAtNDU3NjgxODMxY2UyXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_FMjpg_UX1000_.jpg",
+                "rating": "9.0",
+                "year": "1999",
+                "format": "TV Series",
+                "link": "post.html"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Telugu Otaku",
+        "role": "YouTube News",
+        "image": "https://i.pinimg.com/564x/fb/7d/5e/fb7d5e4904bc4984206e30922881b222.jpg",
+        "description": "Your daily source for all anime airing news in Telugu states.",
+        "picks": [
+            {
+                "title": "Spy x Family",
+                "image": "https://m.media-amazon.com/images/M/MV5BMzlmZGE1MjAtYjc5MTc2NTUxLWFjM2MtYGNkM2ZkZjJjZGIyXkEyXkFqcGdeQXVyMjExMjk0ODk@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.8",
+                "year": "2023",
+                "format": "TV Series"
+            },
+            {
+                "title": "Chainsaw Man",
+                "image": "https://m.media-amazon.com/images/M/MV5BZjY5MjUxNjMtODY5ZC00ZjJhLWJjMDktYmEyZThiNmYzOTQzXkEyXkFqcGdeQXVyMTM1NjM2ODg1._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.8",
+                "year": "2022",
+                "format": "TV Series"
+            },
+            {
+                "title": "Kaiju No. 8",
+                "image": "https://m.media-amazon.com/images/M/MV5BMjYxMmNhNjItZTZhZC00MGEzLWIxNjktM2FiMzQ1GFk0YzEzXkEyXkFqcGdeQXVyMTc3MjY3NTY@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.5",
+                "year": "2024",
+                "format": "TV Series"
+            },
+            {
+                "title": "Attack on Titan",
+                "image": "https://m.media-amazon.com/images/M/MV5BMTY5ODk1NzUyMl5BMl5BanBnXkFtZTgwMjMwMDE3MjI@._V1_FMjpg_UX1000_.jpg",
+                "rating": "9.1",
+                "year": "2013",
+                "format": "TV Series"
+            },
+            {
+                "title": "Black Clover",
+                "image": "https://m.media-amazon.com/images/M/MV5BNTAzYTlkMWEtOTNjZC00ZDU0LWI5ODUtYTRmYzY0MTAzYWZlXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.3",
+                "year": "2017",
+                "format": "TV Series"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Voice of Telugu",
+        "role": "Dubbing Group",
+        "image": "https://i.pinimg.com/236x/2a/39/e0/2a39e05d97e937d55f019f209534927f.jpg",
+        "description": "The team behind the fan-dubs you love.",
+        "picks": [
+            {
+                "title": "Dragon Ball Z",
+                "image": "https://m.media-amazon.com/images/M/MV5BMGMyOThiMGUtYmFmZi00MzQ4LWJiNmYtYjk4ZTM2ZmZjZWYyXkEyXkFqcGdeQXVyNjc2NjA5MTU@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.8",
+                "year": "1989",
+                "format": "TV Series"
+            },
+            {
+                "title": "Death Note",
+                "image": "https://m.media-amazon.com/images/M/MV5BODkzMjhjZWItNDBmNi00YzZkLWJhMzAtOGZhZjIyMjE2YmQ2XkEyXkFqcGdeQXVyMTA4NjE0NjEy._V1_FMjpg_UX1000_.jpg",
+                "rating": "9.0",
+                "year": "2006",
+                "format": "TV Series"
+            },
+            {
+                "title": "Tokyo Revengers",
+                "image": "https://m.media-amazon.com/images/M/MV5BMDBkZTM0YjQtODUzMy00ZjJlLWFkNjctMzdmM2M5MzhiMDFhXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.1",
+                "year": "2021",
+                "format": "TV Series"
+            },
+            {
+                "title": "Blue Lock",
+                "image": "https://m.media-amazon.com/images/M/MV5BNjBlNGEzYjgtNDQyMi00YjIyLTg2MDEtN2I3Y2JmYjcxMjMzXkEyXkFqcGdeQXVyMTA3MDk2NDg2._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.4",
+                "year": "2022",
+                "format": "TV Series"
+            },
+            {
+                "title": "Haikyuu!!",
+                "image": "https://m.media-amazon.com/images/M/MV5BNjMxYjBiMGYtMzgxYS00ZmNiLWIwZGItZDQzNTdkM2JkMTMzXkEyXkFqcGdeQXVyMTcwNzAxMDUx._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.8",
+                "year": "2014",
+                "format": "TV Series"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Anime Editz",
+        "role": "AMV Editor",
+        "image": "https://i.pinimg.com/236x/8e/3c/6e/8e3c6e94e2310189de2507872583802e.jpg",
+        "description": "Creating the hypest AMVs on YouTube.",
+        "picks": [
+            {
+                "title": "Fate/Zero",
+                "image": "https://m.media-amazon.com/images/M/MV5BMjI5MjAxNDM2N15BMl5BanBnXkFtZTgwNTI3ODMzOTE@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.2",
+                "year": "2011",
+                "format": "TV Series"
+            },
+            {
+                "title": "Mob Psycho 100",
+                "image": "https://m.media-amazon.com/images/M/MV5BOTA4YjZlZWMtZGEwci00ZGU5LTkxYWEtYjUyODBlMTQ4M2E4XkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.6",
+                "year": "2016",
+                "format": "TV Series"
+            },
+            {
+                "title": "Vinland Saga",
+                "image": "https://m.media-amazon.com/images/M/MV5BODQzMzcwYTMtNDU2MS00YjE2LTk4M2QtMTVhZWRkY2M5ZmQzXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.8",
+                "year": "2019",
+                "format": "TV Series"
+            },
+            {
+                "title": "Bleach",
+                "image": "https://m.media-amazon.com/images/M/MV5BZjE0YjVjODQtZgyMy00YjMyLWJjYjQtY2IyNzcxZDY1MTdmXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.2",
+                "year": "2004",
+                "format": "TV Series"
+            },
+            {
+                "title": "Fire Force",
+                "image": "https://m.media-amazon.com/images/M/MV5BNGRkZGE0YWYtOWE2Ni00YTM1LWI0YmQtZTZiMjQ4NzQ0MDcyXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+                "rating": "7.7",
+                "year": "2019",
+                "format": "TV Series"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Manga Reader",
+        "role": "Theorist",
+        "image": "https://i.pinimg.com/236x/d6/f2/61/d6f26194b9f07297e59b21f37500593b.jpg",
+        "description": "Predicting the next big twist.",
+        "picks": [
+            {
+                "title": "One Punch Man",
+                "image": "https://m.media-amazon.com/images/M/MV5BNDYxNjQyMjAtNTY2Yi00NmYxLWEyZWMtOWM1YmI0MDUzYzU4XkEyXkFqcGdeQXVyMzM4MjM0Nzg@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.7",
+                "year": "2015",
+                "format": "TV Series"
+            },
+            {
+                "title": "Dr. Stone",
+                "image": "https://m.media-amazon.com/images/M/MV5BZTQyZTE4Y2ItZWRkMS00NWJlLTg5YTctYWIxYWVmNzhhMDcyXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.1",
+                "year": "2019",
+                "format": "TV Series"
+            },
+            {
+                "title": "Monster",
+                "image": "https://m.media-amazon.com/images/M/MV5BM2ZkZGY2YzEtYmY5ZC00ZWYxLTg2MjItMGFhNThjZmZmYjdiXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.7",
+                "year": "2004",
+                "format": "TV Series"
+            },
+            {
+                "title": "Steins;Gate",
+                "image": "https://m.media-amazon.com/images/M/MV5BMjUxODk2MzM4OF5BMl5BanBnXkFtZTgwMTcxOTY5MTE@._V1_FMjpg_UX1000_.jpg",
+                "rating": "9.1",
+                "year": "2011",
+                "format": "TV Series"
+            },
+            {
+                "title": "Code Geass",
+                "image": "https://m.media-amazon.com/images/M/MV5BMjYwOTMxY2MtYzUwMS00YWRlLTk3NzEtNDQ0ZmI4ZGE2YWNiXkEyXkFqcGdeQXVyNjgwMjk0NDU@._V1_FMjpg_UX1000_.jpg",
+                "rating": "8.7",
+                "year": "2006",
+                "format": "TV Series"
+            }
+        ]
+    }
+]

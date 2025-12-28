@@ -1,0 +1,14 @@
+
+    <!-- Mobile News Ticker -->
+    <div class="mobile-news-wrapper">
+        <div class="news-track">
+            <div class="news-item">
+                <span class="news-badge">NEW</span>
+                <span class="news-text">Season 2 is now streaming! Watch the latest episodes exclusively here.</span>
+            </div>
+            <div class="news-item">
+                <span class="news-badge">UPDATE</span>
+                <span class="news-text">Dubbed version coming soon. Stay tuned!</span>
+            </div>
+        </div>
+    </div>

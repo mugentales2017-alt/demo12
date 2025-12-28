@@ -1,0 +1,331 @@
+[
+    {
+        "id": "1",
+        "title": "Solo Leveling",
+        "description": "Watch Solo Leveling in Telugu. Best quality dubbed anime.",
+        "ppt": "crunchyroll",
+        "hero": {
+            "backdrop": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=cover,format=auto,quality=85,width=3840/keyart/G4PH0WXVJ-backdrop_wide",
+            "poster": "https://u.livechart.me/anime_visuals/local_version/15924/image/a86db14caadfa2b7b082a659b54c709a.webp/large.jpg",
+            "logo": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=600/keyart/G4PH0WXVJ-title_logo-en-us",
+            "tags": [
+                "Action",
+                "Fantasy",
+                "Adventure"
+            ]
+        },
+        "seasons": [
+            {
+                "id": "season-1",
+                "name": "Season 1",
+                "type": "info",
+                "overview": {
+                    "studio": "A-1 Pictures",
+                    "dubbingStudio": "Crunchyroll Production",
+                    "status": "Finished Airing",
+                    "format": "TV Series",
+                    "episodes": "12 Episodes",
+                    "duration": "23 min/ep",
+                    "languages": "Telugu, Tamil, Hindi, JP",
+                    "rating": "9.2"
+                }
+            },
+            {
+                "id": "season-2",
+                "name": "Season 2",
+                "type": "countdown",
+                "countdown": {
+                    "title": "Season 2 - Episode 1 (JP)",
+                    "date": "Dec 30, 2025 10:00:00",
+                    "footer": "Airing on December 30, 2025 • A-1 Pictures"
+                }
+            },
+            {
+                "id": "season-3",
+                "name": "OVA",
+                "type": "mixed",
+                "schedule": {
+                    "startDate": "2025-11-30 08:55:00",
+                    "intervalDays": 7,
+                    "startEpisode": 1,
+                    "episodesPerRelease": 1
+                },
+                "countdown": {
+                    "title": "The Shadow's Rise",
+                    "footer": "New Episode Every Sunday!"
+                },
+                "overview": {
+                    "studio": "A-1 Pictures",
+                    "status": "Airing Now",
+                    "statusClass": "status-airing",
+                    "format": "TV Series",
+                    "episodes": " / 12 Released",
+                    "duration": "23 min/ep",
+                    "languages": "JP, EN, ES, PT",
+                    "rating": "--"
+                }
+            }
+        ],
+        "story": "Ten years ago, \"the Gate\" appeared and connected the real world with the realm of magic and monsters. To combat these vile beasts, ordinary people received superhuman powers and became known as \"Hunters\". Twenty-year-old Sung Jin-Woo is one such Hunter, but he is known as the \"World's Weakest,\" owing to his pathetic power compared to even a miserable E-Rank. Still, he hunts monsters tirelessly in low-rank Gates to pay for his mother's medical bills.\n\nHowever, this miserable life changes when Jin-Woo, believing himself to be the only one left to die in a mission gone wrong, wakes up in a hospital three days later to find a mysterious screen floating in front of him. This \"Quest Log\" demands that Jin-Woo completes an unrealistic and intense training program, or face an appropriate penalty. Initially reluctant to comply because of the quest's rigor, Jin-Woo soon finds that it may just transform him into one of the world's most fearsome Hunters.",
+        "cast": [
+            {
+                "name": "Taito Ban",
+                "role": "Voice Artist",
+                "image": "https://cdn.myanimelist.net/images/voiceactors/3/73766.jpg",
+                "characterName": "Sung Jin-Woo",
+                "characterImage": "https://i.pinimg.com/736x/e1/e9/36/e1e936582d5cbb9a97acd872cf86e940.jpg",
+                "seasons": "1 Season",
+                "year": "2024",
+                "platform": "Crunchyroll"
+            },
+            {
+                "name": "Reina Ueda",
+                "role": "Voice Artist",
+                "image": "https://cdn.myanimelist.net/images/voiceactors/3/57662.jpg",
+                "characterName": "Cha Hae-In",
+                "characterImage": "https://i.pinimg.com/736x/e1/e9/36/e1e936582d5cbb9a97acd872cf86e940.jpg",
+                "seasons": "1 Season",
+                "year": "2024",
+                "platform": "Crunchyroll"
+            },
+            {
+                "name": "Genta Nakamura",
+                "role": "Voice Artist",
+                "image": "https://cdn.myanimelist.net/images/voiceactors/2/70450.jpg",
+                "characterName": "Yoo Jin-Ho",
+                "characterImage": "https://i.pinimg.com/736x/e1/e9/36/e1e936582d5cbb9a97acd872cf86e940.jpg",
+                "seasons": "1 Season",
+                "year": "2024",
+                "platform": "Crunchyroll"
+            }
+        ],
+        "crew": [
+            {
+                "name": "Shunsuke Nakashige",
+                "role": "Director",
+                "image": "https://cdn.myanimelist.net/images/voiceactors/2/54833.jpg",
+                "mediaSource": "A-1 Pictures"
+            },
+            {
+                "name": "Hiroyuki Sawano",
+                "role": "Music Composer",
+                "image": "https://cdn.myanimelist.net/images/voiceactors/1/53613.jpg",
+                "mediaSource": "A-1 Pictures"
+            }
+        ],
+        "platforms": [
+            {
+                "name": "Crunchyroll",
+                "class": "crunchyroll",
+                "url": "#"
+            },
+            {
+                "name": "Netflix",
+                "class": "netflix",
+                "url": "#"
+            },
+            {
+                "name": "Prime Video",
+                "class": "prime",
+                "url": "#"
+            }
+        ],
+        "media": {
+            "trailers": [
+                {
+                    "title": "Official Trailer 1",
+                    "type": "Trailer",
+                    "url": "3NUizzImhig"
+                },
+                {
+                    "title": "Teaser PV Season 1",
+                    "type": "Teaser",
+                    "url": "i-8-xFFIOoM"
+                }
+            ]
+        }
+    },
+    {
+        "id": "2",
+        "title": "Jujutsu Kaisen",
+        "ppt": "netflix",
+        "description": "Curses are born from negative emotions. Ryomen Sukuna, a powerful curse, is sealed away.",
+        "hero": {
+            "backdrop": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=cover,format=auto,quality=85,width=3840/keyart/GRDV0019R-backdrop_wide",
+            "poster": "https://www.themoviedb.org/t/p/original/hDWZst7CTzuio28XW909uQc28a.jpg",
+            "logo": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=600/keyart/GRDV0019R-title_logo-en-us",
+            "tags": [
+                "Action",
+                "Supernatural",
+                "School"
+            ]
+        },
+        "seasons": [
+            {
+                "id": "season-1",
+                "name": "Season 1",
+                "type": "info",
+                "overview": {
+                    "studio": "MAPPA",
+                    "dubbingStudio": "Crunchyroll",
+                    "status": "Finished Airing",
+                    "format": "TV Series",
+                    "episodes": "24 Episodes",
+                    "duration": "24 min/ep",
+                    "languages": "Telugu, Tamil, Hindi, JP",
+                    "rating": "8.5"
+                }
+            },
+            {
+                "id": "season-2",
+                "name": "Hidden Inventory",
+                "type": "info",
+                "overview": {
+                    "studio": "MAPPA",
+                    "dubbingStudio": "Crunchyroll",
+                    "status": "Finished Airing",
+                    "format": "TV Series",
+                    "episodes": "23 Episodes",
+                    "duration": "24 min/ep",
+                    "languages": "Telugu, Tamil, Hindi, JP",
+                    "rating": "8.9"
+                }
+            }
+        ],
+        "story": "Idly indulging in baseless paranormal activities with the Occult Club, high schooler Yuuji Itadori spends his days at either the clubroom or the hospital, where he visits his bedridden grandfather. However, this leisurely lifestyle soon takes a turn for the strange when he unknowingly encounters a cursed item. Triggering a chain of supernatural occurrences, Yuuji finds himself suddenly thrust into the world of Curses—dreadful beings formed from human malice and negativity.",
+        "cast": [
+            {
+                "name": "Junya Enoki",
+                "role": "Voice Artist",
+                "image": "https://cdn.myanimelist.net/images/voiceactors/3/64835.jpg",
+                "characterName": "Yuji Itadori",
+                "characterImage": "https://i.pinimg.com/736x/13/26/5d/13265d6255146c2bf20163980757752e.jpg",
+                "seasons": "2 Seasons",
+                "year": "2020",
+                "platform": "Crunchyroll"
+            },
+            {
+                "name": "Yuma Uchida",
+                "role": "Voice Artist",
+                "image": "https://cdn.myanimelist.net/images/voiceactors/3/64836.jpg",
+                "characterName": "Megumi Fushiguro",
+                "characterImage": "https://i.pinimg.com/736x/d4/0b/c3/d40bc3021990422119306443c6838634.jpg",
+                "seasons": "2 Seasons",
+                "year": "2020",
+                "platform": "Crunchyroll"
+            }
+        ],
+        "crew": [
+            {
+                "name": "Sunghoo Park",
+                "role": "Director",
+                "image": "https://cdn.myanimelist.net/images/voiceactors/2/54833.jpg",
+                "mediaSource": "MAPPA"
+            }
+        ],
+        "platforms": [
+            {
+                "name": "Crunchyroll",
+                "class": "crunchyroll",
+                "url": "#"
+            },
+            {
+                "name": "Netflix",
+                "class": "netflix",
+                "url": "#"
+            }
+        ],
+        "media": {
+            "trailers": [
+                {
+                    "title": "Official Trailer",
+                    "type": "Trailer",
+                    "url": "Multi1a6aQY"
+                }
+            ]
+        }
+    },
+    {
+        "id": "3",
+        "title": "Demon Slayer",
+        "ppt": "crunchyroll",
+        "description": "It is the Taisho Period in Japan. Tanjiro, a kindhearted boy who sells charcoal for a living, finds his family slaughtered by a demon.",
+        "hero": {
+            "backdrop": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=cover,format=auto,quality=85,width=3840/keyart/GY5P48XEY-backdrop_wide",
+            "poster": "https://image.tmdb.org/t/p/original/wrCVHdkBlBWdJUZPvnJWcBRuhSY.jpg",
+            "logo": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=600/keyart/GY5P48XEY-title_logo-en-us",
+            "tags": [
+                "Action",
+                "Demons",
+                "Historical"
+            ]
+        },
+        "seasons": [
+            {
+                "id": "season-1",
+                "name": "Unwavering Resolve",
+                "type": "info",
+                "overview": {
+                    "studio": "ufotable",
+                    "dubbingStudio": "Crunchyroll",
+                    "status": "Finished Airing",
+                    "format": "TV Series",
+                    "episodes": "26 Episodes",
+                    "duration": "24 min/ep",
+                    "languages": "Telugu, Tamil, Hindi, JP",
+                    "rating": "8.9"
+                }
+            },
+            {
+                "id": "season-2",
+                "name": "Mugen Train Ark",
+                "type": "info",
+                "overview": {
+                    "studio": "ufotable",
+                    "dubbingStudio": "Crunchyroll",
+                    "status": "Finished Airing",
+                    "format": "TV Series",
+                    "episodes": "7 Episodes",
+                    "duration": "24 min/ep",
+                    "languages": "Telugu, Tamil, Hindi, JP",
+                    "rating": "8.9"
+                }
+            }
+        ],
+        "story": "Ever since the death of his father, the burden of supporting the family has fallen upon Tanjiro Kamado's shoulders. Though living impoverished on a remote mountain, the Kamado family are able to enjoy a relatively peaceful and happy life. One day, Tanjiro decides to go down to the local village to make a little money selling charcoal. On his way back, night falls, forcing Tanjiro to take shelter in the house of a strange man, who warns him of the existence of flesh-eating demons that lurk in the woods at night.",
+        "cast": [
+            {
+                "name": "Natsuki Hanae",
+                "role": "Voice Artist",
+                "image": "https://cdn.myanimelist.net/images/voiceactors/3/64835.jpg",
+                "characterName": "Tanjiro Kamado",
+                "characterImage": "https://i.pinimg.com/736x/55/a3/1b/55a31b78297058a9886290823521361c.jpg",
+                "seasons": "4 Seasons",
+                "year": "2019",
+                "platform": "Crunchyroll"
+            }
+        ],
+        "crew": [],
+        "platforms": [
+            {
+                "name": "Netflix",
+                "class": "netflix",
+                "url": "#"
+            },
+            {
+                "name": "Crunchyroll",
+                "class": "crunchyroll",
+                "url": "#"
+            }
+        ],
+        "media": {
+            "trailers": [
+                {
+                    "title": "Trailer",
+                    "type": "Trailer",
+                    "url": "VQGCKyvzIM4"
+                }
+            ]
+        }
+    }
+]

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">TADB - Telugu Anime Database</title>
+    <meta name="description" content="Watch Solo Leveling in Telugu. Best quality dubbed anime.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="loader.css">
+</head>
+
+<body class="post-page" style="overflow: hidden;">
+
+    <!-- TADB Premium Preloader -->
+    <div id="preloader">
+        <div class="loader-bg-glow"></div>
+        <div class="loader-main">
+            <div class="logo-container">
+                <div class="logo-ring"></div>
+                <div class="logo-ring-active"></div>
+                <div class="logo-inner">
+                    <svg viewBox="0 0 100 100" class="tadb-core-logo">
+                        <path d="M25 40 L50 25 L75 40 L75 60 L50 75 L25 60 Z" fill="none" stroke="currentColor"
+                            stroke-width="8" stroke-linejoin="round" />
+                        <path d="M45 42 L58 50 L45 58 Z" fill="currentColor" />
+                    </svg>
+                </div>
+            </div>
+            <div class="loader-text-wrap">
+                <h1 class="loader-title">TADB</h1>
+                <p class="loader-subtitle">Telugu Anime Database</p>
+            </div>
+            <div class="loader-progress-box">
+                <div class="loader-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bulb Theme Switcher -->
+    <div class="bulb-container">
+        <div class="wire"></div>
+        <div class="bulb">
+            <div class="filaments"></div>
+        </div>
+        <span class="bulb-hint" id="bulbHint">Use me for Light Mode</span>
+        <div class="switch-cord" id="themeCord">
+            <div class="handle"></div>
+            <span class="cord-hint">Click here</span>
+        </div>
+    </div>
+
+    <!-- Side Navigation (Same as Index) -->
+    <!-- Side Navigation -->
+    <div class="side-nav-wrapper">
+        <button class="side-menu-btn" aria-label="Toggle Menu">
+            <span class="btn-text">MENU</span>
+            <span class="btn-arrow"><i class="fas fa-rocket"></i></span>
+        </button>
+
+        <div class="side-menu-items">
+            <a href="index.html" class="side-nav-item" data-angle="-10">
+                <span>Home</span>
+            </a>
+            <a href="#" class="side-nav-item" data-angle="25">
+                <span>About</span>
+            </a>
+            <a href="creators.html" class="side-nav-item" data-angle="60">
+                <span>Creators</span>
+            </a>
+            <a href="cast-crew.html" class="side-nav-item" data-angle="95">
+                <span>Cast</span>
+            </a>
+        </div>
+    </div>
+
+
+
+    <!-- Main Content -->
+    <!-- Header / Hero Section -->
+    <section class="post-hero">
+        <div class="hero-backdrop">
+            <!-- Using a solid color or gradient fallback if image fails, typically this would be a dynamic image -->
+            <div class="backdrop-overlay"></div>
+        </div>
+        <div class="hero-body">
+            <div class="hero-poster">
+                <img id="heroPoster" src="" alt="Poster">
+            </div>
+            <div class="hero-details">
+                <img id="heroLogo" src="" alt="Logo" class="hero-logo" style="display:none">
+                <!-- Hidden by default until loaded -->
+                <h1 id="heroTitleText" style="display:none; color:white; font-size:3rem; margin-bottom:10px;"></h1>
+
+                <div class="hero-tags" id="heroTags">
+                    <!-- Tags injected here -->
+                </div>
+
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg"><i class="fas fa-play"></i> Watch Trailer</button>
+                    <button class="btn btn-secondary btn-lg"><i class="fas fa-bookmark"></i> Add to List</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile News Ticker -->
+    <div class="mobile-news-wrapper">
+        <div class="news-track">
+            <div class="news-item">
+                <span class="news-badge">NEW</span>
+                <span class="news-text">Season 2 is now streaming! Watch the latest episodes exclusively here.</span>
+            </div>
+            <div class="news-item">
+                <!-- Duplicate for smooth loop if needed, depends on CSS, but keeping simple for now -->
+                <span class="news-badge">UPDATE</span>
+                <span class="news-text">Dubbed version coming soon. Stay tuned!</span>
+            </div>
+            <!-- Duplicates for seamless scrolling -->
+            <div class="news-item">
+                <span class="news-badge">NEW</span>
+                <span class="news-text">Season 2 is now streaming! Watch the latest episodes exclusively here.</span>
+            </div>
+            <div class="news-item">
+                <span class="news-badge">UPDATE</span>
+                <span class="news-text">Dubbed version coming soon. Stay tuned!</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="post-content container">
+
+        <!-- Overview & Seasons -->
+        <section class="post-section overview-section">
+            <div class="section-header-row">
+                <h2 class="section-heading">Overview</h2>
+            </div>
+
+            <div class="seasons-container" id="seasonsContainer">
+                <!-- JS injected tabs and panels -->
+            </div>
+        </section>
+
+        <!-- Story Section -->
+        <section class="post-section story-section">
+            <h2 class="section-heading">Storyline</h2>
+            <div class="story-content spoiler-container" id="storySpoiler">
+                <div class="spoiler-overlay" onclick="revealSpoiler()">
+                    <div class="spoiler-trigger-btn">
+                        <i class="fas fa-eye-slash"></i>
+                        <span>Click to View Spoilers</span>
+                    </div>
+                </div>
+                <div class="spoiler-text-blur" id="storyText">
+                    <!-- Javascript will insert text here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Cast & Crew -->
+        <section class="post-section cast-section">
+            <div class="cast-split-layout">
+
+                <!-- Main Cast Column -->
+                <div class="cast-column">
+                    <h3 class="subsection-heading">Main Cast</h3>
+                    <div class="cast-list" id="castList">
+                        <!-- JS injected -->
+                    </div>
+                </div>
+
+                <!-- Production Crew Column -->
+                <div class="cast-column">
+                    <h3 class="subsection-heading">Production Crew</h3>
+                    <div class="cast-list" id="crewList">
+                        <!-- JS injected -->
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Where to Watch -->
+        <section class="post-section watch-section">
+            <h2 class="section-heading">Where to Watch</h2>
+            <div class="platform-grid" id="platformGrid">
+                <!-- JS injected -->
+            </div>
+        </section>
+
+        <!-- Trailers & Media -->
+        <section class="post-section media-section">
+            <div class="media-header-stack" style="gap: 20px; display: flex; flex-direction: column;">
+                <h2 class="section-heading">Trailers & Media</h2>
+                <div class="media-tabs-wrapper">
+                    <div class="media-tabs">
+                        <button class="media-tab active"
+                            onclick="switchMedia(event, 'media-trailers')">TRAILERS</button>
+                        <button class="media-tab" onclick="switchMedia(event, 'media-clips')">CLIPS</button>
+                        <button class="media-tab" onclick="switchMedia(event, 'media-openings')">OPENINGS</button>
+                        <button class="media-tab" onclick="switchMedia(event, 'media-endings')">ENDINGS</button>
+                        <button class="media-tab" onclick="switchMedia(event, 'media-gallery')">GALLERY</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trailers Content -->
+            <div id="media-trailers" class="media-gallery video-grid">
+                <!-- JS Injected -->
+            </div>
+
+            <!-- Clips Content -->
+            <div id="media-clips" class="media-gallery video-grid" style="display: none;">
+                <!-- JS Injected -->
+            </div>
+
+            <!-- Openings Content -->
+            <div id="media-openings" class="media-gallery video-grid" style="display: none;">
+                <!-- JS Injected -->
+            </div>
+
+            <!-- Endings Content -->
+            <div id="media-endings" class="media-gallery video-grid" style="display: none;">
+                <!-- JS Injected -->
+            </div>
+
+            <!-- Gallery Content -->
+            <div id="media-gallery" class="media-gallery video-grid" style="display: none;">
+                <!-- JS Injected -->
+            </div>
+        </section>
+
+        <br><br><br>
+
+    </main>
+
+    <!-- Modal for Cast Details -->
+    <div id="castModal" class="modal-overlay" onclick="closeCastModal(event)">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeCastModal(null)">&times;</button>
+
+            <div class="modal-header-bg"></div>
+
+            <div class="modal-body">
+                <div class="modal-main-img-wrapper">
+                    <img id="m_artistImg" src="" alt="" class="modal-artist-img">
+                    <div class="modal-badges">
+                        <span id="m_role" class="modal-role-badge">Voice Artist</span>
+                    </div>
+                </div>
+
+                <div class="modal-info-stack">
+                    <h2 id="m_artistName" class="modal-artist-name">Artist Name</h2>
+                    <h4 class="modal-anime-title">in <span id="m_animeTitle">Anime Title</span></h4>
+
+                    <div class="modal-char-block">
+                        <span class="label">Playing Role</span>
+                        <h3 id="m_charName" class="modal-char-name">Character Name</h3>
+                    </div>
+
+                    <div class="modal-stats-grid">
+                        <div class="modal-stat">
+                            <i class="fas fa-layer-group"></i>
+                            <span class="label">Seasons</span>
+                            <span id="m_seasons" class="val">2</span>
+                        </div>
+                        <div class="modal-stat">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span class="label">Year</span>
+                            <span id="m_year" class="val">2024</span>
+                        </div>
+                        <div class="modal-stat">
+                            <i class="fas fa-broadcast-tower"></i>
+                            <span class="label">Platform</span>
+                            <span id="m_platform" class="val">CR</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for Trailer (New) -->
+    <div id="trailerModal" class="modal-overlay" onclick="closeTrailerModal(event)">
+        <div class="modal-card" style="max-width: 800px; width: 90%;">
+            <button class="modal-close" onclick="closeTrailerModal(null)"
+                style="top: -15px; right: -15px; background: var(--primary-color); border-color: white;">&times;</button>
+            <div class="video-wrapper">
+                <iframe id="trailerFrame" src="" frameborder="0" allowfullscreen allow="autoplay"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <!-- Footer (Credits Only) -->
+    <footer class="post-footer"
+        style="text-align: center; padding: 20px; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 50px;">
+        <p style="color: var(--text-grey); font-size: 14px;">&copy; 2025 TADB. All Rights Reserved.</p>
+    </footer>
+
+    <script src="loader.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

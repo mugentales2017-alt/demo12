@@ -1,0 +1,39 @@
+[
+    {
+        "id": "artist_001",
+        "name": "Taito Ban",
+        "role": "Voice Artist",
+        "image": "https://cdn.myanimelist.net/images/voiceactors/3/73766.jpg",
+        "socials": {
+            "instagram": "https://www.instagram.com/seiyuu_ban/",
+            "twitter": "https://twitter.com/taito_ban"
+        }
+    },
+    {
+        "id": "artist_002",
+        "name": "Aleks Le",
+        "role": "Voice Artist",
+        "image": "https://cdn.myanimelist.net/images/voiceactors/2/60787.jpg",
+        "socials": {
+            "instagram": "https://www.instagram.com/aleksle.vo/",
+            "twitter": "https://twitter.com/AleksLeVO"
+        }
+    },
+    {
+        "id": "artist_003",
+        "name": "Hiroyuki Sawano",
+        "role": "Music Composer",
+        "image": "https://cdn.myanimelist.net/images/voiceactors/3/43336.jpg",
+        "socials": {
+            "instagram": "https://www.instagram.com/sawano_nZk/",
+            "twitter": "https://twitter.com/sawano_nZk"
+        }
+    },
+    {
+        "id": "artist_004",
+        "name": "Shunsuke Nakashige",
+        "role": "Director",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Image_created_with_a_mobile_phone.png/640px-Image_created_with_a_mobile_phone.png",
+        "socials": {}
+    }
+]

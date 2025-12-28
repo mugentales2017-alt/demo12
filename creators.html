@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creators - TADB</title>
+    <meta name="description" content="Meet the creators and their top anime picks.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="loader.css">
+</head>
+
+<body style="overflow: hidden;">
+
+    <!-- TADB Premium Preloader -->
+    <div id="preloader">
+        <div class="loader-bg-glow"></div>
+        <div class="loader-main">
+            <div class="logo-container">
+                <div class="logo-ring"></div>
+                <div class="logo-ring-active"></div>
+                <div class="logo-inner">
+                    <svg viewBox="0 0 100 100" class="tadb-core-logo">
+                        <path d="M25 40 L50 25 L75 40 L75 60 L50 75 L25 60 Z" fill="none" stroke="currentColor"
+                            stroke-width="8" stroke-linejoin="round" />
+                        <path d="M45 42 L58 50 L45 58 Z" fill="currentColor" />
+                    </svg>
+                </div>
+            </div>
+            <div class="loader-text-wrap">
+                <h1 class="loader-title">TADB</h1>
+                <p class="loader-subtitle">Telugu Anime Database</p>
+            </div>
+            <div class="loader-progress-box">
+                <div class="loader-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bulb Theme Switcher -->
+    <div class="bulb-container">
+        <div class="wire"></div>
+        <div class="bulb">
+            <div class="filaments"></div>
+        </div>
+        <span class="bulb-hint" id="bulbHint">Use me for Light Mode</span>
+        <div class="switch-cord" id="themeCord">
+            <div class="handle"></div>
+            <span class="cord-hint">Click here</span>
+        </div>
+    </div>
+
+    <!-- Side Navigation -->
+    <!-- Side Navigation -->
+    <div class="side-nav-wrapper">
+        <button class="side-menu-btn" aria-label="Toggle Menu">
+            <span class="btn-text">MENU</span>
+            <span class="btn-arrow"><i class="fas fa-rocket"></i></span>
+        </button>
+
+        <div class="side-menu-items">
+            <a href="index.html" class="side-nav-item" data-angle="-10">
+                <span>Home</span>
+            </a>
+            <a href="#" class="side-nav-item" data-angle="25">
+                <span>About</span>
+            </a>
+            <a href="creators.html" class="side-nav-item" data-angle="60">
+                <span>Creators</span>
+            </a>
+            <a href="cast-crew.html" class="side-nav-item" data-angle="95">
+                <span>Cast</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Creators Hero -->
+    <header class="creators-hero">
+        <div class="container hero-content">
+            <h1 class="hero-title">Meet the <span class="highlight">Visionaries</span></h1>
+            <p class="hero-subtitle">Discover the content creators driving the Telugu Anime community forward. <br>Click
+                on a profile to see their top recommendations.</p>
+        </div>
+        <div class="hero-overlay-gradient"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Creators Profile Section -->
+        <section class="creators-list-section">
+            <div class="container">
+                <div class="creators-wrapper" id="creatorsWrapper">
+                    <!-- Creators injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Suggestions Section -->
+        <section class="suggestions-section" id="suggestionsSection">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="suggestionTitle">Select a Creator</h2>
+                    <p class="suggestion-subtitle" id="suggestionSubtitle">to view their top 5 Telugu Anime picks</p>
+                </div>
+
+                <div class="suggestions-grid" id="suggestionsGrid">
+                    <!-- Cards injected via JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="copyright">
+            <p>&copy; 2025 TADB. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="loader.js"></script>
+    <script src="creators.js"></script>
+    <script src="script.js"></script> <!-- Reusing main script for sidebar/bulb -->
+</body>
+
+</html>

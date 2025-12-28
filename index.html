@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TADB - Telugu Anime Database</title>
+    <meta name="description"
+        content="The ultimate destination for Telugu dubbed anime movies and series. Explore our vast collection.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="loader.css">
+</head>
+
+<body style="overflow: hidden;">
+
+    <!-- TADB Premium Preloader -->
+    <div id="preloader">
+        <div class="loader-bg-glow"></div>
+        <div class="loader-main">
+            <div class="logo-container">
+                <div class="logo-ring"></div>
+                <div class="logo-ring-active"></div>
+                <div class="logo-inner">
+                    <svg viewBox="0 0 100 100" class="tadb-core-logo">
+                        <path d="M25 40 L50 25 L75 40 L75 60 L50 75 L25 60 Z" fill="none" stroke="currentColor"
+                            stroke-width="8" stroke-linejoin="round" />
+                        <path d="M45 42 L58 50 L45 58 Z" fill="currentColor" />
+                    </svg>
+                </div>
+            </div>
+            <div class="loader-text-wrap">
+                <h1 class="loader-title">TADB</h1>
+                <p class="loader-subtitle">Telugu Anime Database</p>
+            </div>
+            <div class="loader-progress-box">
+                <div class="loader-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bulb Theme Switcher -->
+    <div class="bulb-container">
+        <div class="wire"></div>
+        <div class="bulb">
+            <div class="filaments"></div>
+        </div>
+        <span class="bulb-hint" id="bulbHint">Use me for Light Mode</span>
+        <div class="switch-cord" id="themeCord">
+            <div class="handle"></div>
+            <span class="cord-hint">Click here</span>
+        </div>
+    </div>
+
+    <!-- Side Navigation -->
+    <!-- Side Navigation -->
+    <div class="side-nav-wrapper">
+        <button class="side-menu-btn" aria-label="Toggle Menu">
+            <span class="btn-text">MENU</span>
+            <span class="btn-arrow"><i class="fas fa-rocket"></i></span>
+        </button>
+
+        <div class="side-menu-items">
+            <a href="index.html" class="side-nav-item" data-angle="-10">
+                <span>Home</span>
+            </a>
+            <a href="#" class="side-nav-item" data-angle="25">
+                <span>About</span>
+            </a>
+            <a href="creators.html" class="side-nav-item" data-angle="60">
+                <span>Creators</span>
+            </a>
+            <a href="cast-crew.html" class="side-nav-item" data-angle="95">
+                <span>Cast</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="slider">
+            <!-- Slide 1 -->
+            <div class="slide active"
+                style="background-image: url('https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=cover,format=auto,quality=85,width=3840/keyart/G4PH0WXVJ-backdrop_wide');">
+                <div class="overlay"></div>
+                <div class="container slide-content">
+                    <div class="hero-info-stack">
+                        <img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=600/keyart/G6NQ5DWZ6-title_logo-en-us"
+                            alt="Title Logo" class="slide-logo">
+
+                        <div class="slide-meta">
+                            <span class="age-rating">U/A 16+</span>
+                            <span class="meta-sep">♦</span>
+                            <span class="meta-item">Sub | Dub</span>
+                            <span class="meta-sep">♦</span>
+                            <span class="meta-item">Action, Fantasy, Shonen</span>
+                        </div>
+                    </div>
+                    <div class="slide-btns">
+                        <a href="post.html" class="btn btn-primary"><i class="fas fa-play"></i> Watch Now</a>
+                        <a href="post.html" class="btn btn-secondary"><i class="fas fa-info-circle"></i> Details</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide"
+                style="background-image: url('https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=cover,format=auto,quality=85,width=3840/keyart/GP5HJ84P7-backdrop_wide');">
+                <div class="overlay"></div>
+                <div class="container slide-content">
+                    <div class="hero-info-stack">
+                        <img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=600/keyart/GP5HJ84P7-title_logo-en-us"
+                            alt="Title Logo" class="slide-logo">
+                        <div class="slide-meta">
+                            <span class="age-rating">U/A 13+</span>
+                            <span class="meta-sep">♦</span>
+                            <span class="meta-item">Sub | Dub</span>
+                            <span class="meta-sep">♦</span>
+                            <span class="meta-item">Hero, Action, Superpower</span>
+                        </div>
+                    </div>
+                    <div class="slide-btns">
+                        <a href="post.html" class="btn btn-primary"><i class="fas fa-play"></i> Watch Now</a>
+                        <a href="post.html" class="btn btn-secondary"><i class="fas fa-info-circle"></i> Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-controls">
+            <button class="prev-slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="next-slide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <div class="slider-dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+        </div>
+    </header>
+
+
+
+    <!-- Explore Section (Moved after Featured) -->
+    <!-- (Wait, user asked for search BEFORE Featured, and Explore AFTER Featured. So Explore is already After. I need to put Search BEFORE Featured. ) -->
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-bar-wrapper">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" placeholder="Search for anime..." class="search-input">
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Upcoming Section (Dynamic Slider) -->
+    <section class="upcoming-section">
+        <div class="container">
+            <h2 class="section-title">Upcoming <span class="highlight">Animes</span></h2>
+            <div class="upcoming-slider-wrapper">
+                <div class="upcoming-slider" id="upcomingSlider">
+                    <!-- Content injected via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Episodes Section -->
+    <section class="latest-episodes-section">
+        <div class="container">
+            <h2 class="section-title">Latest <span class="highlight">Episodes</span></h2>
+            <div class="upcoming-slider-wrapper">
+                <div class="upcoming-slider" id="latestEpisodesSlider">
+                    <!-- Content injected via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section id="featured" class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured <span class="highlight">Posts</span></h2>
+                <div class="pagination-controls" id="paginationControls">
+                    <!-- JS will populate buttons here -->
+                </div>
+            </div>
+
+            <div class="movie-grid">
+                <!-- Content injected via JS -->
+            </div>
+
+            <!-- Bottom Pagination -->
+            <div class="pagination-controls bottom-controls" id="paginationControlsBottom">
+                <!-- JS will populate buttons here -->
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Explore Section (Moved after Featured) -->
+    <section class="explore-section">
+        <div class="container">
+            <h2 class="section-title">Explore <span class="highlight">More</span></h2>
+            <div class="explore-grid">
+                <!-- Card 1 -->
+                <a href="cast-crew.html" class="explore-card">
+                    <div class="icon-box">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Cast & Crew</h3>
+                    <p>Discover the voices behind the characters.</p>
+                </a>
+                <!-- Card 2 -->
+                <a href="creators.html" class="explore-card">
+                    <div class="icon-box">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <h3>Creators List</h3>
+                    <p>Meet the visionary studios and artists.</p>
+                </a>
+                <!-- Card 3 -->
+                <a href="theater-releases.html" class="explore-card">
+                    <div class="icon-box">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3>Theater Releases</h3>
+                    <p>Find anime movies in AP & TS theaters.</p>
+                </a>
+                <!-- Card 4 -->
+                <a href="imdb-ratings.html" class="explore-card">
+                    <div class="icon-box">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Top Rated IMDB</h3>
+                    <p>Browse the highest rated masterpieces.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Platform Browse Section -->
+    <section class="platform-section">
+        <div class="container">
+            <h2 class="section-title" style="text-align:center; margin-bottom: 25px; font-size: 28px;">Browse by <span
+                    class="highlight">Platform</span></h2>
+            <div class="platform-browse-grid" id="platformGrid">
+                <!-- Platform Buttons Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Bouncing Slime Animation -->
+    <div class="runner-container">
+        <div class="slime-runner">
+            <svg viewBox="0 0 100 100" class="slime-svg">
+                <!-- Slime Body -->
+                <path d="M20,70 Q20,30 50,30 Q80,30 80,70 Q80,90 50,90 Q20,90 20,70" fill="currentColor" />
+                <!-- Eyes -->
+                <circle cx="40" cy="60" r="4" fill="white" />
+                <circle cx="60" cy="60" r="4" fill="white" />
+                <!-- Blush -->
+                <circle cx="35" cy="70" r="3" fill="rgba(255,255,255,0.3)" />
+                <circle cx="65" cy="70" r="3" fill="rgba(255,255,255,0.3)" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h2>TADB</h2>
+                <p>Your #1 source for Telugu Dubbed Anime.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Movies</a></li>
+                    <li><a href="#">Request Anime</a></li>
+                    <li><a href="#">DMCA</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 TADB. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="loader.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

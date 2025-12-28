@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Check Script Loading</title>
+</head>
+<body>
+    <h1>Script Loading Test</h1>
+    <div id="results"></div>
+
+    <script>
+        console.log('=== BEFORE LOADING SCRIPTS ===');
+        console.log('navigateToSection:', typeof navigateToSection);
+        console.log('addSeasonItem:', typeof addSeasonItem);
+    </script>
+
+    <script src="data-suggestions.js"></script>
+    <script>
+        console.log('=== AFTER data-suggestions.js ===');
+        console.log('AUTOCOMPLETE_DATA:', typeof window.AUTOCOMPLETE_DATA);
+    </script>
+
+    <script src="admin.js"></script>
+    <script>
+        console.log('=== AFTER admin.js ===');
+        console.log('navigateToSection:', typeof navigateToSection);
+        console.log('addSeasonItem:', typeof addSeasonItem);
+        console.log('addCastMember:', typeof addCastMember);
+        console.log('addCrewMember:', typeof addCrewMember);
+        console.log('showPostForm:', typeof showPostForm);
+        console.log('savePost:', typeof savePost);
+
+        const results = document.getElementById('results');
+        results.innerHTML = `
+            <h2>Results:</h2>
+            <p>navigateToSection: ${typeof navigateToSection}</p>
+            <p>addSeasonItem: ${typeof addSeasonItem}</p>
+            <p>addCastMember: ${typeof addCastMember}</p>
+            <p>addCrewMember: ${typeof addCrewMember}</p>
+            <p>showPostForm: ${typeof showPostForm}</p>
+            <p>savePost: ${typeof savePost}</p>
+            <p style="color: ${typeof navigateToSection === 'function' ? 'green' : 'red'}">
+                ${typeof navigateToSection === 'function' ? '✅ Scripts loaded successfully!' : '❌ Scripts failed to load!'}
+            </p>
+        `;
+    </script>
+</body>
+</html>

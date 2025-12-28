@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Rated IMDb Anime - TADB</title>
+    <meta name="description" content="Explore the highest rated Telugu dubbed anime based on IMDb ratings.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- SmartCrop.js for Content-Aware Image Cropping -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/smartcrop/2.0.3/smartcrop.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="loader.css">
+</head>
+
+<body style="overflow: hidden;">
+
+    <!-- TADB Premium Preloader -->
+    <div id="preloader">
+        <div class="loader-bg-glow"></div>
+        <div class="loader-main">
+            <div class="logo-container">
+                <div class="logo-ring"></div>
+                <div class="logo-ring-active"></div>
+                <div class="logo-inner">
+                    <svg viewBox="0 0 100 100" class="tadb-core-logo">
+                        <path d="M25 40 L50 25 L75 40 L75 60 L50 75 L25 60 Z" fill="none" stroke="currentColor"
+                            stroke-width="8" stroke-linejoin="round" />
+                        <path d="M45 42 L58 50 L45 58 Z" fill="currentColor" />
+                    </svg>
+                </div>
+            </div>
+            <div class="loader-text-wrap">
+                <h1 class="loader-title">TADB</h1>
+                <p class="loader-subtitle">Telugu Anime Database</p>
+            </div>
+            <div class="loader-progress-box">
+                <div class="loader-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+    <style>
+        /* specific Styles for IMDb Page */
+        .page-header-section {
+            padding: 120px 0 40px;
+            background: linear-gradient(180deg, rgba(var(--primary-rgb), 0.1) 0%, rgba(10, 10, 10, 0) 100%);
+            text-align: center;
+        }
+
+        .page-title {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--text-white);
+        }
+
+        .page-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-grey);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* --- New IMDb List Design --- */
+        .imdb-list-view {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            max-width: 1500px;
+            margin: 0 auto;
+        }
+
+
+
+        .imdb-item {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            height: 120px;
+            /* Increased height */
+            /* Adjust as needed */
+            border-radius: 60px;
+            /* Increased radius */
+            /* Full pill shape */
+            overflow: hidden;
+            background-color: #1a1a1a;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+            color: white;
+            border: 4px solid rgba(255, 255, 255, 0.9);
+            /* Thicker border */
+        }
+
+        .imdb-item:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 25px rgba(var(--primary-rgb), 0.4);
+            border-color: var(--primary-color);
+        }
+
+        /* Background Image */
+        img.imdb-bg-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            /* Default Fallback */
+            z-index: 0;
+            filter: brightness(0.7);
+            transition: object-position 0.5s ease, filter 0.3s ease;
+        }
+
+        .imdb-item:hover img.imdb-bg-image {
+            filter: brightness(1.1);
+        }
+
+        /* Gradient Overlay to make text readable */
+        .imdb-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg,
+                    rgba(0, 0, 0, 0.9) 0%,
+                    rgba(0, 0, 0, 0.4) 30%,
+                    rgba(0, 0, 0, 0.4) 70%,
+                    rgba(0, 0, 0, 0.9) 100%);
+            z-index: 1;
+        }
+
+        /* Rank Circle */
+        .rank-circle-wrapper {
+            position: relative;
+            z-index: 2;
+            margin-left: 5px;
+            /* Reduced margin */
+            flex-shrink: 0;
+        }
+
+        .rank-circle {
+            width: 80px;
+            /* Increased size */
+            height: 80px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: black;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            font-size: 2.5rem;
+            /* Increased font */
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+            border: 4px solid white;
+        }
+
+        /* Content (Title) */
+        .imdb-content {
+            position: relative;
+            z-index: 2;
+            flex-grow: 1;
+            padding: 0 5px 0 10px;
+            /* Reduced left padding to move title left */
+            display: flex;
+            align-items: center;
+        }
+
+        .imdb-title {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            font-size: 2.2rem;
+            /* Increased size */
+            text-transform: uppercase;
+            line-height: 1;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        /* Rating Badge */
+        .rating-badge-wrapper {
+            position: relative;
+            z-index: 2;
+            margin-right: 5px;
+            /* Reduced margin */
+            flex-shrink: 0;
+        }
+
+        .rating-pill {
+            display: flex;
+            align-items: center;
+            background: white;
+            padding: 5px 25px 5px 15px;
+            border-radius: 50px;
+            height: 86px;
+            /* Increased height */
+            min-width: 180px;
+            /* Increased width */
+            color: black;
+            justify-content: center;
+            border: 4px solid white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+        }
+
+        .rating-score {
+            font-size: 3.8rem;
+            /* Dramatically bigger */
+            font-weight: 900;
+            line-height: 1;
+            margin-right: 8px;
+            letter-spacing: -2px;
+        }
+
+        .rating-sub {
+            display: flex;
+            flex-direction: column;
+            font-size: 0.7rem;
+            font-weight: 700;
+            line-height: 1;
+            color: #333;
+        }
+
+        .rating-sub .imdb-logo {
+            background: #f5c518;
+            color: black;
+            padding: 1px 3px;
+            border-radius: 2px;
+            margin-bottom: 2px;
+            display: inline-block;
+            text-align: center;
+            font-size: 0.6rem;
+        }
+
+        /* Tablet / Standard Desktop: 2 items per row */
+        @media (min-width: 900px) {
+            .imdb-list-view {
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+            }
+        }
+
+        /* Large screens: 2 items per row + Compact Size */
+        @media (min-width: 1400px) {
+            .imdb-list-view {
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+                max-width: 1300px;
+            }
+
+            .imdb-item {
+                height: 85px;
+                /* Increased to fit larger badge */
+                border-radius: 45px;
+                border-width: 3px;
+            }
+
+            .rank-circle-wrapper {
+                margin-left: 6px;
+            }
+
+            .rank-circle {
+                width: 50px;
+                height: 50px;
+                font-size: 1.4rem;
+                border-width: 2px;
+            }
+
+            .imdb-content {
+                padding: 0 8px;
+            }
+
+            .imdb-title {
+                font-size: 1.1rem;
+            }
+
+            .rating-badge-wrapper {
+                margin-right: 6px;
+            }
+
+            .rating-pill {
+                height: 70px;
+                /* Increased size */
+                min-width: 150px;
+                padding: 5px 15px;
+                border-width: 3px;
+            }
+
+            .rating-score {
+                font-size: 2.8rem;
+                /* Larger font */
+                letter-spacing: -1px;
+            }
+
+            .rating-sub {
+                transform: scale(0.75);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2rem;
+            }
+
+            .imdb-item {
+                height: 90px;
+                border-radius: 45px;
+                border: 3px solid rgba(255, 255, 255, 0.9);
+            }
+
+            .rank-circle {
+                width: 60px;
+                height: 60px;
+                font-size: 1.8rem;
+                border-width: 3px;
+            }
+
+            .imdb-title {
+                font-size: 1.3rem;
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+
+            .rating-pill {
+                height: 64px;
+                min-width: 130px;
+                padding: 5px 15px 5px 10px;
+                border-width: 3px;
+            }
+
+            .rating-score {
+                font-size: 2.5rem;
+                letter-spacing: -1px;
+            }
+
+            .rating-sub {
+                transform: scale(0.9);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .imdb-item {
+                height: 70px;
+            }
+
+            .rank-circle {
+                width: 50px;
+                height: 50px;
+                font-size: 1.2rem;
+                margin-left: 8px;
+            }
+
+            .imdb-title {
+                font-size: 0.9rem;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                max-width: 120px;
+            }
+
+            .rating-pill {
+                height: 50px;
+                min-width: 90px;
+                margin-right: 8px;
+            }
+
+            .rating-score {
+                font-size: 1.5rem;
+            }
+
+            .rating-sub {
+                transform: scale(0.9);
+            }
+        }
+
+        /* New Pagination Design Styles from previous request kept implicitly or explicitly below */
+        .pagination-container-new {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+
+        .page-btn-new {
+            width: 45px;
+            height: 45px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-grey);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .page-btn-new:hover {
+            background: rgba(var(--primary-rgb), 0.1);
+            border-color: var(--primary-color);
+            color: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        .page-btn-new.active {
+            background: var(--primary-color);
+            border-color: var(--primary-color);
+            color: #000;
+            box-shadow: 0 4px 15px rgba(var(--primary-rgb), 0.4);
+        }
+
+        .page-btn-new:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+    </style>
+    </head>
+
+    <body class="imdb-page">
+
+        <!-- Bulb Theme Switcher -->
+        <div class="bulb-container">
+            <div class="wire"></div>
+            <div class="bulb">
+                <div class="filaments"></div>
+            </div>
+            <span class="bulb-hint" id="bulbHint">Use me for Light Mode</span>
+            <div class="switch-cord" id="themeCord">
+                <div class="handle"></div>
+                <span class="cord-hint">Click here</span>
+            </div>
+        </div>
+
+        <!-- Side Navigation -->
+        <div class="side-nav-wrapper">
+            <button class="side-menu-btn" aria-label="Toggle Menu">
+                <span class="btn-text">MENU</span>
+                <span class="btn-arrow"><i class="fas fa-rocket"></i></span>
+            </button>
+
+            <div class="side-menu-items">
+                <a href="index.html" class="side-nav-item" data-angle="-10">
+                    <span>Home</span>
+                </a>
+                <a href="#" class="side-nav-item" data-angle="25">
+                    <span>About</span>
+                </a>
+                <a href="creators.html" class="side-nav-item" data-angle="60">
+                    <span>Creators</span>
+                </a>
+                <a href="cast-crew.html" class="side-nav-item" data-angle="95">
+                    <span>Cast</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Page Header -->
+        <header class="page-header-section">
+            <div class="container">
+                <h1 class="page-title">Top Rated <span class="highlight">IMDb</span> Anime</h1>
+                <p class="page-subtitle">Discover the highest-rated Telugu dubbed anime series and movies, sorted by
+                    popularity and critical acclaim.</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <section class="featured-section">
+            <div class="container">
+                <!-- Top Pagination -->
+                <div class="pagination-container-new" id="paginationControls">
+                </div>
+
+                <div class="movie-grid">
+                    <!-- Content injected via JS -->
+                </div>
+
+                <!-- Bottom Pagination -->
+                <div class="pagination-container-new" id="paginationControlsBottom">
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container footer-content">
+                <div class="footer-logo">
+                    <h2>TADB</h2>
+                    <p>Your #1 source for Telugu Dubbed Anime.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">Movies</a></li>
+                        <li><a href="#">Request Anime</a></li>
+                        <li><a href="#">DMCA</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TADB. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <script src="loader.js"></script>
+        <script src="script.js"></script>
+    </body>
+
+</html>

@@ -1,0 +1,85 @@
+[
+    {
+        "id": "trl_01",
+        "title": "Solo Leveling -Reawakening-",
+        "poster": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=600/keyart/G50UZED9V-poster_tall",
+        "releaseDate": "January 20, 2025",
+        "languages": [
+            "Japanese",
+            "English"
+        ],
+        "description": "Watch the special theatrical screening featuring a recap of the first season and an exclusive look at the first two episodes of Season 2.",
+        "locations": [
+            {
+                "state": "Telangana",
+                "district": "Hyderabad",
+                "city": "Hyderabad",
+                "theater": "PVR: Nexus Hyderabad",
+                "format": "2D"
+            },
+            {
+                "state": "Telangana",
+                "district": "Hyderabad",
+                "city": "Hyderabad",
+                "theater": "Inox: GVK One, Banjara Hills",
+                "format": "2D"
+            },
+            {
+                "state": "Andhra Pradesh",
+                "district": "Visakhapatnam",
+                "city": "Vizag",
+                "theater": "Cinepolis: V Square",
+                "format": "2D"
+            }
+        ]
+    },
+    {
+        "id": "trl_02",
+        "title": "Blue Lock The Movie -EPISODE Nagi-",
+        "poster": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=600/keyart/G9VHN9N0Z-poster_tall",
+        "releaseDate": "February 15, 2025",
+        "languages": [
+            "Japanese",
+            "English",
+            "Hindi"
+        ],
+        "description": "The story of Nagi Seishiro and his entry into the Blue Lock project.",
+        "locations": [
+            {
+                "state": "Telangana",
+                "district": "Hyderabad",
+                "city": "Hyderabad",
+                "theater": "AMB Cinemas: Gachibowli",
+                "format": "IMAX"
+            },
+            {
+                "state": "Andhra Pradesh",
+                "district": "Vijayawada",
+                "city": "Vijayawada",
+                "theater": "PVR: Ripples Mall",
+                "format": "2D"
+            }
+        ]
+    },
+    {
+        "id": "trl_03",
+        "title": "Haikyu!! The Dumpster Battle",
+        "poster": "https://qqcdnpictest.mxplay.com/pic/c871a0719e229551978c6c6603aaeb11/en/2x3/320x480/test_pic1763552720802.webp",
+        "releaseDate": "March 10, 2025",
+        "languages": [
+            "Japanese",
+            "English",
+            "Telugu"
+        ],
+        "description": "Shoyo Hinata joins Karasuno High's volleyball club to be like his idol, a former Karasuno player known as the 'Little Giant'.",
+        "locations": [
+            {
+                "state": "Telangana",
+                "district": "Hyderabad",
+                "city": "Hyderabad",
+                "theater": "PVR: Forum Sujana Mall",
+                "format": "2D"
+            }
+        ]
+    }
+]
